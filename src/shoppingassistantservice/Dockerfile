@@ -11,7 +11,7 @@ FROM docker.io/library/python:3.15-slim
 
 WORKDIR /app
 
-COPY --from=builder /usr/local/lib/python3.15/ /usr/local/lib/python3.15/site-package
+COPY --from=builder /usr/local/lib/python3.15/ /usr/local/lib/python3.15/
 COPY . .
 
 EXPOSE 8080
